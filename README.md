@@ -1,14 +1,14 @@
 <div align="center">
 
-# CCNA Enterprise Packet Tracer Labs
+# Packet Tracer Labs
 
-**Hands-on networking labs and projects for CCNA Enterprise preparation.**
+**Hands-on networking labs and projects.**
 
 </div>
 
 ## About
 
-This repository documents practical exercises and projects created with Cisco Packet Tracer as part of a focused CCNA study plan. The labs help apply networking concepts through configuration, verification, and troubleshooting in a simulated environment.
+This repository documents practical exercises and projects created with Cisco Packet Tracer. The labs help apply networking concepts through configuration, verification, and troubleshooting in a simulated environment.
 
 ## Topics
 
